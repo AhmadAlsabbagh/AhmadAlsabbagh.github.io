@@ -1,12 +1,12 @@
 languages:
+  - item: Go (Golang)
   - item: Ruby
   - item: Python
   - item: Java
   - item: JavaScript (Node.js)
-  - item: Go (Golang)
-  - item: Hack (Hacklang)
   - item: TypeScript
   - item: SQL
+  - item: Hack (Hacklang)
 
 frameworks:
   - item: Ruby on Rails
@@ -16,13 +16,11 @@ frameworks:
   - item: Django
 
 technologies:
+  - item: Amazon Web Services (AWS)
   - item: Confluent Kafka
-  - item: Git & GitHub
   - item: Docker
   - item: Kubernetes
-  - item: Amazon Web Services (AWS)
+  - item: Git & GitHub
   - item: MySQL
   - item: PostgreSQL
-  - item: CircleCI
-  - item: Jenkins
-  - item: GitHub Actions
+  - item: Redis

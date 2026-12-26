@@ -1,12 +1,22 @@
+- company: Meta
+  url: https://about.meta.com/
+  time: May 2026 - Current
+  position: Software Engineer, Core Ads Growth
+
+- company: Paxos
+  url: https://paxos.com/
+  time: Jan 2026 - Apr 2026 (4 months)
+  position: Software Engineer, Dashboard & API
+
 - company: Coalition
   url: https://www.coalitioninc.com/en-ca
-  time: May 2024 - Current
-  position: Software Engineer I
+  time: May 2024 - Dec 2025 (1 year 8 months)
+  position: Software Engineer, Carriers and Accounts
 
 - company: Flipp
   url: https://flipp.com/
   time: May 2023 - May 2024 (1 year)
-  position: Software Engineer I
+  position: Software Engineer, Content Layer
 
 - company: Meta (Facebook)
   url: https://about.facebook.com/
@@ -16,7 +26,7 @@
 - company: Flipp
   url: https://flipp.com/
   time: May 2021 - Apr 2022 (1 year)
-  position: Software Engineer
+  position: Software Engineer Intern
 
 - company: University of Toronto
   url: https://www.utoronto.ca/
